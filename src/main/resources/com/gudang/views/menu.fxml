@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.gudang.controllers.MenuController">
+    <top>
+        <ToolBar>
+            <Label text="Menu Utama" styleClass="title"/>
+            <Pane HBox.hgrow="ALWAYS"/>
+            <Button text="Logout" onAction="#logout"/>
+        </ToolBar>
+    </top>
+    <center>
+        <VBox alignment="CENTER" spacing="12">
+            <Button text="Manajemen Barang" onAction="#toBarang" prefWidth="220"/>
+            <Button text="Manajemen Supplier" onAction="#toSupplier" prefWidth="220"/>
+            <Button text="Manajemen Customer" onAction="#toCustomer" prefWidth="220"/>
+        </VBox>
+    </center>
+</BorderPane>

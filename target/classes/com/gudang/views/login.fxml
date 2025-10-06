@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.gudang.controllers.LoginController" prefWidth="420" prefHeight="280">
+    <children>
+        <VBox spacing="10.0" AnchorPane.leftAnchor="40" AnchorPane.rightAnchor="40" AnchorPane.topAnchor="40">
+            <Label text="Login Aplikasi Gudang" styleClass="title"/>
+            <TextField fx:id="txtUsername" promptText="Username (admin)"/>
+            <PasswordField fx:id="txtPassword" promptText="Password (123)"/>
+            <Button text="Login" onAction="#onLogin" maxWidth="Infinity"/>
+            <Label fx:id="lblError" styleClass="error"/>
+        </VBox>
+    </children>
+</AnchorPane>
